@@ -110,4 +110,20 @@ I plan to do:
 This week was not very different from the last weeks, however we were finally able to begin designing our website. 
 
 
+Weekly Report Name: Jacob Bodayla Date: 10/19/2020
+I have finished:
+	Description	Status
+1 Created repository for meeting logs	Made sure that we were tracking all of the proper details and progress reports	In progress
+2 Met with group and displayed to DR. Tew the new functions created	Viewed the site that Ayden created 	complete
+3 created a rough draft website to use as a mock up	Helped design for the layout of the page in the future, received requirements from DR. Tew about what we needed to add	complete
+
+I plan to do:
+	Description	Status
+1 Meet with Dr. Tew	Meet with Dr. Tew to talk about any progress we have made this week and get updates about using the USI domain.	incomplete
+2 Continue background work and work on Proposal Draft	Work on documentation  and Proposal Outline	Partially complete 
+3 Finalize the repository site	Determine what site layout is best and finish implementing it/ invite users to add/change documentation  	Partially Complete
+
+This week was not very different from the last weeks, however we were finally able to begin designing our website. 
+
+
 

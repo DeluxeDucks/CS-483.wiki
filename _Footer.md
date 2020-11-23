@@ -126,4 +126,34 @@ I plan to do:
 This week was not very different from the last weeks, however we were finally able to begin designing our website. 
 
 
+Weekly Report Name: Jacob Bodayla Date: 11/16/2020
+I have finished:
+	Description	Status
+1 Updated repository for meeting logs	Made sure that we were tracking all of the proper details and progress reports	In progress
+2 Began finalizing the last parts of the website in order to present	Wrapped up designing the site 	incomplete
+3 		
+
+I plan to do:
+	Description	Status
+1 Meet with Dr. Tew	Decide what needs to be left for next semesters group	incomplete
+2 Continue background work and work on Proposal Draft	Work on documentation  and Proposal Outline	Partially complete 
+3 Finalize the repository site	Finish creating how to papers  	Partially Complete
+
+This week was not very different from the last weeks, however we were finally able to begin designing our website. 
+
+
+Weekly Report Name: Jacob Bodayla Date: 11/23/2020
+I have finished:
+	Description	Status
+1 Created repository for meeting logs	Made sure that we were tracking all of the proper details and progress reports and made sure that all papers were finished	In progress
+2 Worked on presentation aides for final display of working site	Finished last documentation requirements and created PowerPoint	In progress
+3 		
+
+I plan to do:
+	Description	Status
+1 Create presentation for final draft of website	Decide what needs to be left for next semesters group and generate presentation materials	incomplete
+2 Continue background work and work on Proposal Draft	Work on documentation  and Proposal Outline	Partially complete 
+3 Finalize the repository site	Finish creating how to papers  	Partially Complete
+
+This week was not very different from the last weeks, however we were finally able to begin designing our website. 
 
